@@ -1,4 +1,3 @@
-Hello :D
 
 ## # How to use
 
@@ -11,7 +10,7 @@ Install dependencies:
 cd shibaac
 npm i
 ```
-Run dev server:
+Adjust config.js located at **/src/util/config.js** and then run local development server
 ```bash
 npm run dev
 ```
