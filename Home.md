@@ -14,3 +14,5 @@ Adjust config.js located at **/src/util/config.js** and then run local developme
 ```bash
 npm run dev
 ```
+
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
