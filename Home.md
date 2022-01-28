@@ -1,5 +1,5 @@
 
-## # How to use
+## # Development
 
 First clone repository:
 ```bash
