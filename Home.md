@@ -1,4 +1,4 @@
-## # Database
+## Database
 In order to use the website with full features, you need to set up database server.
 
 To do so, you have two options:
@@ -11,7 +11,7 @@ Steps to configure this project with one of the apps from above
 - Set up .env file to use your database credentials and you are good to go.
 
 
-## # Development
+## Development
 
 First clone repository:
 ```bash
@@ -29,5 +29,5 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-## # Production
+## Production
 Too early for that :)
