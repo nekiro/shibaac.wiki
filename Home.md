@@ -15,7 +15,7 @@ Steps to configure this project with one of the apps from above
 
 First clone repository:
 ```bash
-git clone https://github.com/nekiro/SHIBAac.git
+git clone https://github.com/nekiro/shibaac.git
 ```
 Install dependencies:
 ```bash
