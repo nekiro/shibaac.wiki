@@ -17,6 +17,9 @@ First clone repository:
 ```bash
 git clone https://github.com/nekiro/shibaac.git
 ```
+
+Download Node.js https://nodejs.org/en/download/
+
 Install dependencies:
 ```bash
 cd shibaac
