@@ -6,9 +6,17 @@ To do so, you have two options:
 2. https://www.wampserver.com/en/download-wampserver-64bits/
 
 Steps to configure this project with one of the apps from above
-- Install app of your choice and create new database, import schema.sql from [tfs schema]( https://github.com/otland/forgottenserver/blob/master/schema.sql)
-- Additionally import schema.sql located in root of this project.
-- Set up .env file to use your database credentials and you are good to go.
+- Set up .env file to use your database credentials (connection string)
+
+Navigate to shibaac project directory and execute following commands to set up database:
+```bash
+npx prisma db push
+```
+Seed the database (OPTIONAL)
+```
+npx prisma db seed 
+```
+
 
 
 ## Development
