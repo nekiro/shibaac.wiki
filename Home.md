@@ -51,13 +51,6 @@ Before you start, you need to have Docker installed on your machine. Download it
 
 Setup Database
 
-Navigate to the project root and simply run:
-
-```bash
-docker-compose build
-```
-
-
 This will pull the MySQL 5.7 image, and start the database with the settings you've defined in the docker-compose.yml and .env file.
 
 Initialize and Seed Database with Docker
