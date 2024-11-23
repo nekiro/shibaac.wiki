@@ -14,8 +14,6 @@ To setup website and seed the database:
 docker-compose up -d
 ```
 
-Once you've set up your database with Docker, you can also run the entire development environment inside a Docker container.
-
 This will start the development server inside a Docker container, ensuring all dependencies and environment configurations are consistent across all developer setups.
 
 ### Access the Development Server
