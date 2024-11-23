@@ -37,6 +37,3 @@ Adjust .env located at root of the project and then run local development server
 ```bash
 npm run dev
 ```
-
-## Production
-Too early for that :)
