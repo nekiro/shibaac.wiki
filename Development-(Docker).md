@@ -8,7 +8,7 @@ This will pull the image, and start the database with the settings you've define
 
 #### 3. Initialize and Seed Database with Docker
 
-To setup and seed the database:
+To setup website and seed the database:
 
 ```bash
 docker-compose up -d
